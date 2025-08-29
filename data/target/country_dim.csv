@@ -1,0 +1,250 @@
+country_key,country_code,country_name
+country_001,AD,Andorra
+country_002,AE,United Arab Emirates
+country_003,AF,Afghanistan
+country_004,AG,Antigua and Barbuda
+country_005,AI,Anguilla
+country_006,AL,Albania
+country_007,AM,Armenia
+country_008,AO,Angola
+country_009,AQ,Antarctica
+country_010,AR,Argentina
+country_011,AS,American Samoa
+country_012,AT,Austria
+country_013,AU,Australia
+country_014,AW,Aruba
+country_015,AX,Åland Islands
+country_016,AZ,Azerbaijan
+country_017,BA,Bosnia and Herzegovina
+country_018,BB,Barbados
+country_019,BD,Bangladesh
+country_020,BE,Belgium
+country_021,BF,Burkina Faso
+country_022,BG,Bulgaria
+country_023,BH,Bahrain
+country_024,BI,Burundi
+country_025,BJ,Benin
+country_026,BL,Saint Barthélemy
+country_027,BM,Bermuda
+country_028,BN,Brunei Darussalam
+country_029,BO,Bolivia
+country_030,BQ,Bonaire
+country_031,BR,Brazil
+country_032,BS,Bahamas
+country_033,BT,Bhutan
+country_034,BV,Bouvet Island
+country_035,BW,Botswana
+country_036,BY,Belarus
+country_037,BZ,Belize
+country_038,CA,Canada
+country_039,CC,Cocos (Keeling) Islands
+country_040,CD,Congo
+country_041,CF,Central African Republic
+country_042,CG,Congo
+country_043,CH,Switzerland
+country_044,CI,Côte d'Ivoire
+country_045,CK,Cook Islands
+country_046,CL,Chile
+country_047,CM,Cameroon
+country_048,CN,China
+country_049,CO,Colombia
+country_050,CR,Costa Rica
+country_051,CU,Cuba
+country_052,CV,Cabo Verde
+country_053,CW,Curaçao
+country_054,CX,Christmas Island
+country_055,CY,Cyprus
+country_056,CZ,Czechia
+country_057,DE,Germany
+country_058,DJ,Djibouti
+country_059,DK,Denmark
+country_060,DM,Dominica
+country_061,DO,Dominican Republic
+country_062,DZ,Algeria
+country_063,EC,Ecuador
+country_064,EE,Estonia
+country_065,EG,Egypt
+country_066,EH,Western Sahara
+country_067,ER,Eritrea
+country_068,ES,Spain
+country_069,ET,Ethiopia
+country_070,FI,Finland
+country_071,FJ,Fiji
+country_072,FK,Falkland Islands (Malvinas)
+country_073,FM,Micronesia
+country_074,FO,Faroe Islands
+country_075,FR,France
+country_076,GA,Gabon
+country_077,GB,United Kingdom
+country_078,GD,Grenada
+country_079,GE,Georgia
+country_080,GF,French Guiana
+country_081,GG,Guernsey
+country_082,GH,Ghana
+country_083,GI,Gibraltar
+country_084,GL,Greenland
+country_085,GM,Gambia
+country_086,GN,Guinea
+country_087,GP,Guadeloupe
+country_088,GQ,Equatorial Guinea
+country_089,GR,Greece
+country_090,GS,South Georgia and the South Sandwich Islands
+country_091,GT,Guatemala
+country_092,GU,Guam
+country_093,GW,Guinea-Bissau
+country_094,GY,Guyana
+country_095,HK,Hong Kong
+country_096,HM,Heard Island and McDonald Islands
+country_097,HN,Honduras
+country_098,HR,Croatia
+country_099,HT,Haiti
+country_100,HU,Hungary
+country_101,ID,Indonesia
+country_102,IE,Ireland
+country_103,IL,Israel
+country_104,IM,Isle of Man
+country_105,IN,India
+country_106,IO,British Indian Ocean Territory
+country_107,IQ,Iraq
+country_108,IR,Iran
+country_109,IS,Iceland
+country_110,IT,Italy
+country_111,JE,Jersey
+country_112,JM,Jamaica
+country_113,JO,Jordan
+country_114,JP,Japan
+country_115,KE,Kenya
+country_116,KG,Kyrgyzstan
+country_117,KH,Cambodia
+country_118,KI,Kiribati
+country_119,KM,Comoros
+country_120,KN,Saint Kitts and Nevis
+country_121,KP,North Korea
+country_122,KR,South Korea
+country_123,KW,Kuwait
+country_124,KY,Cayman Islands
+country_125,KZ,Kazakhstan
+country_126,LA,Lao People's Democratic Republic
+country_127,LB,Lebanon
+country_128,LC,Saint Lucia
+country_129,LI,Liechtenstein
+country_130,LK,Sri Lanka
+country_131,LR,Liberia
+country_132,LS,Lesotho
+country_133,LT,Lithuania
+country_134,LU,Luxembourg
+country_135,LV,Latvia
+country_136,LY,Libya
+country_137,MA,Morocco
+country_138,MC,Monaco
+country_139,MD,Moldova
+country_140,ME,Montenegro
+country_141,MF,Saint Martin (French part)
+country_142,MG,Madagascar
+country_143,MH,Marshall Islands
+country_144,MK,North Macedonia
+country_145,ML,Mali
+country_146,MM,Myanmar
+country_147,MN,Mongolia
+country_148,MO,Macao
+country_149,MP,Northern Mariana Islands
+country_150,MQ,Martinique
+country_151,MR,Mauritania
+country_152,MS,Montserrat
+country_153,MT,Malta
+country_154,MU,Mauritius
+country_155,MV,Maldives
+country_156,MW,Malawi
+country_157,MX,Mexico
+country_158,MY,Malaysia
+country_159,MZ,Mozambique
+country_160,,Namibia
+country_161,NC,New Caledonia
+country_162,NE,Niger
+country_163,NF,Norfolk Island
+country_164,NG,Nigeria
+country_165,NI,Nicaragua
+country_166,NL,Netherlands
+country_167,NO,Norway
+country_168,NP,Nepal
+country_169,NR,Nauru
+country_170,NU,Niue
+country_171,NZ,New Zealand
+country_172,OM,Oman
+country_173,PA,Panama
+country_174,PE,Peru
+country_175,PF,French Polynesia
+country_176,PG,Papua New Guinea
+country_177,PH,Philippines
+country_178,PK,Pakistan
+country_179,PL,Poland
+country_180,PM,Saint Pierre and Miquelon
+country_181,PN,Pitcairn
+country_182,PR,Puerto Rico
+country_183,PS,Palestine
+country_184,PT,Portugal
+country_185,PW,Palau
+country_186,PY,Paraguay
+country_187,QA,Qatar
+country_188,RE,Réunion
+country_189,RO,Romania
+country_190,RS,Serbia
+country_191,RU,Russian Federation
+country_192,RW,Rwanda
+country_193,SA,Saudi Arabia
+country_194,SB,Solomon Islands
+country_195,SC,Seychelles
+country_196,SD,Sudan
+country_197,SE,Sweden
+country_198,SG,Singapore
+country_199,SH,Saint Helena
+country_200,SI,Slovenia
+country_201,SJ,Svalbard and Jan Mayen
+country_202,SK,Slovakia
+country_203,SL,Sierra Leone
+country_204,SM,San Marino
+country_205,SN,Senegal
+country_206,SO,Somalia
+country_207,SR,Suriname
+country_208,SS,South Sudan
+country_209,ST,Sao Tome and Principe
+country_210,SV,El Salvador
+country_211,SX,Sint Maarten (Dutch part)
+country_212,SY,Syrian Arab Republic
+country_213,SZ,Eswatini
+country_214,TC,Turks and Caicos Islands
+country_215,TD,Chad
+country_216,TF,French Southern Territories
+country_217,TG,Togo
+country_218,TH,Thailand
+country_219,TJ,Tajikistan
+country_220,TK,Tokelau
+country_221,TL,Timor-Leste
+country_222,TM,Turkmenistan
+country_223,TN,Tunisia
+country_224,TO,Tonga
+country_225,TR,Turkey
+country_226,TT,Trinidad and Tobago
+country_227,TV,Tuvalu
+country_228,TW,Taiwan
+country_229,TZ,Tanzania
+country_230,UA,Ukraine
+country_231,UG,Uganda
+country_232,UM,United States Minor Outlying Islands
+country_233,US,United States
+country_234,UY,Uruguay
+country_235,UZ,Uzbekistan
+country_236,VA,Holy See (Vatican City State)
+country_237,VC,Saint Vincent and the Grenadines
+country_238,VE,Venezuela
+country_239,VG,Virgin Islands
+country_240,VI,Virgin Islands
+country_241,VN,Viet Nam
+country_242,VU,Vanuatu
+country_243,WF,Wallis and Futuna
+country_244,WS,Samoa
+country_245,YE,Yemen
+country_246,YT,Mayotte
+country_247,ZA,South Africa
+country_248,ZM,Zambia
+country_249,ZW,Zimbabwe
